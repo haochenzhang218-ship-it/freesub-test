@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaohe
   type: vmess
-  server: 87.82.206.6
+  server: 87.82.206.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇱🇻 LV 02 - xiaohe
   type: vless
   server: 82.24.145.222
@@ -37,10 +37,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇱🇻 LV 04 - xiaohe
   type: vmess
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -48,10 +48,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇱🇻 LV 05 - xiaohe
   type: vless
-  server: 82.41.162.98
+  server: e842det.lv1.hopnode.icu
   port: 443
   uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
   udp: true
@@ -63,7 +63,7 @@ proxies:
   client-fingerprint: chrome
 - name: 🇱🇻 LV 06 - xiaohe
   type: vless
-  server: e842det.lv1.hopnode.icu
+  server: 82.41.162.98
   port: 443
   uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
   udp: true
