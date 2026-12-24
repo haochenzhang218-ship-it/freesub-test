@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - xiaohe
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 212.2.39.52
+  port: 443
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
 - name: 🇵🇱 PL 02 - xiaohe
   type: vmess
   server: 84.20.4.84
@@ -35,16 +36,23 @@ proxies:
   udp: true
 - name: 🇵🇱 PL 04 - xiaohe
   type: vmess
-  server: 178.95.224.15
-  port: 11371
+  server: 178.95.224.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
+  servername: None
 - name: 🇵🇱 PL 05 - xiaohe
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 PL 06 - xiaohe
   type: vmess
   server: 178.95.224.15
   port: 11371
@@ -55,13 +63,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 06 - xiaohe
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 PL 07 - xiaohe
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.95.224.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +85,7 @@ proxy-groups:
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
   - 🇵🇱 PL 06 - xiaohe
+  - 🇵🇱 PL 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +97,6 @@ proxy-groups:
   - 🇵🇱 PL 04 - xiaohe
   - 🇵🇱 PL 05 - xiaohe
   - 🇵🇱 PL 06 - xiaohe
+  - 🇵🇱 PL 07 - xiaohe
 rules:
 - MATCH,PROXIES
