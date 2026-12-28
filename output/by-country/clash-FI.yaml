@@ -5,34 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: dfa197a9-e411-4a3c-aaa0-5ffcd90ac497
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: trx.tools
-  network: ws
-  ws-opts:
-    path: /api/v2/partner-ddg/
-    headers:
-      Host: s677777.autokupol.ru
-- name: 🇫🇮 FI 02 - xiaohe
-  type: ss
-  server: 2.56.179.86
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
-  udp: true
-- name: 🇫🇮 FI 03 - xiaohe
   type: ss
   server: 213.176.92.148
   port: 40647
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-- name: 🇫🇮 FI 04 - xiaohe
+- name: 🇫🇮 FI 02 - xiaohe
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -43,6 +22,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇮 FI 03 - xiaohe
+  type: ss
+  server: 2.56.179.86
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: UtWhjh720Kl0Lsi5C8Y6qa65WZI5I4sW
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,7 +37,6 @@ proxy-groups:
   - 🇫🇮 FI 01 - xiaohe
   - 🇫🇮 FI 02 - xiaohe
   - 🇫🇮 FI 03 - xiaohe
-  - 🇫🇮 FI 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -60,6 +45,5 @@ proxy-groups:
   - 🇫🇮 FI 01 - xiaohe
   - 🇫🇮 FI 02 - xiaohe
   - 🇫🇮 FI 03 - xiaohe
-  - 🇫🇮 FI 04 - xiaohe
 rules:
 - MATCH,PROXIES
